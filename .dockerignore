@@ -1,0 +1,16 @@
+.git
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+catboost_info/
+.env
+
+Flood_project/
+Flood_project_final_submiss*/
+*.zip
+*.rar
+*.7z
+
+notebooks/.ipynb_checkpoints/
+reports/*.docx
+reports/*.pdf

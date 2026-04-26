@@ -1,0 +1,15 @@
+site_id,site_name,river_name,state,nwps_id,target_threshold_ft,action_stage_ft,region,notes
+05438500,Kishwaukee River at Belvidere,Kishwaukee River,IL,,4.72,,Illinois,core_selected
+05498700,South Fabius River above Newark,South Fabius River,MO,,6.69,,Missouri,core_selected
+05527500,Kankakee River near Wilmington,Kankakee River,IL,,5.16,,Illinois,core_selected
+05539900,West Branch Du Page River near West Chicago,West Branch Du Page River,IL,,5.36,,Illinois,core_selected
+06893500,Blue River at Kansas City,Blue River,MO,,7.99,,Missouri,core_selected
+06902000,Grand River near Sumner,Grand River,MO,SNZM7,26,21,Missouri,core_selected
+06908000,Blackwater River at Blue Lick,Blackwater River,MO,,29.44,,Missouri,core_selected
+06909000,Missouri River at Boonville,Missouri River,MO,BOZM7,21,18,Missouri,core_selected
+06910450,Missouri River at Jefferson City,Missouri River,MO,JFFM7,23,21,Missouri,core_selected
+06919500,Cedar Creek near Pleasant View,Cedar Creek,MO,,12.2,,Missouri,core_selected
+06935965,Missouri River at St. Charles,Missouri River,MO,SCLM7,25,23,Missouri,core_selected
+07020850,Mississippi River at Cape Girardeau,Mississippi River,MO,CPGM7,32,29,Missouri,core_selected
+07052820,Flat Creek below Jenkins,Flat Creek,MO,,7.35,,Missouri,core_selected
+07188838,Little Sugar Creek near Pineville,Little Sugar Creek,MO,,5.68,,Missouri,core_selected
